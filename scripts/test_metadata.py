@@ -21,6 +21,10 @@ class MetadataTests(unittest.TestCase):
         self.repo['topics'] = [f'topic-{n}' for n in range(20)]
         self.assertEqual(metadata.topics(self.repo, self.intro), self.repo['topics'])
 
+    def test_regression_tests_are_not_a_statistical_method(self):
+        self.assertNotIn('regression', metadata.topics(self.repo, 'Run the software regression suite.'))
+        self.assertIn('regression', metadata.topics(self.repo, 'We use linear regression for pricing.'))
+
     @patch('metadata.api', return_value=[])
     def test_manual_edits_are_preserved(self, api):
         self.repo['description'] = 'Custom introduction'

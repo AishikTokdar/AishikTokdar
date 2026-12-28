@@ -105,6 +105,8 @@ def topics(repo, text):
         if term in existing or term not in TERMS:
             continue
         pattern = r'(?<![\w-])' + term.replace('-', r'[\s-]') + r'(?![\w-])'
+        if term == 'regression':
+            pattern = r'\b(?:linear|logistic|multiple|polynomial|ridge|lasso) regression\b|\bregression (?:model|task|analysis|problem|tree)s?\b'
         evidence = re.findall(pattern, prose)
         if term == lang or (len(term) > 2 and evidence and
                             (len(evidence) >= 2 or re.search(pattern, prose[:600]))):
