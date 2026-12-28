@@ -8,6 +8,7 @@ from pathlib import Path
 import re
 from urllib.request import Request, urlopen
 from xml.etree import ElementTree
+from projects import update_projects
 
 ROOT = Path(__file__).resolve().parents[1]
 USER = 'AishikTokdar'
@@ -152,7 +153,7 @@ def activity(days):
 def main():
     repos, days = repositories(), calendar()
     readme = ROOT / 'README.md'
-    content = readme.read_text(encoding='utf-8')
+    content = update_projects(readme.read_text(encoding='utf-8'), repos)
     for name, (image, alt) in [('numbers', numbers(repos, days)),
                                ('languages', languages(repos)), ('activity', activity(days))]:
         pattern = f'(<img src="assets/{name}.svg" [^>]*alt=")[^"]*"'
