@@ -8,7 +8,7 @@
 
 <p align="center"><a href="https://www.linkedin.com/in/aishiktokdar/"><img src="assets/link0.svg" width="143" alt="LinkedIn"></a> &nbsp; <a href="https://aishiktokdar.github.io/12T-Schmitt-Trigger-SRAM/"><img src="assets/link1.svg" width="143" alt="SRAM viewer"></a> &nbsp; <a href="https://aishiktokdar.github.io/Dual-Axis-Solar-Tracking-and-Real-Time-Energy-Performance-Monitoring/"><img src="assets/link2.svg" width="143" alt="Solar tracker"></a> &nbsp; <a href="https://researchpaperrag.pages.dev/"><img src="assets/link3.svg" width="143" alt="Paper search"></a></p>
 
-<p><img src="assets/numbers.svg" width="100%" alt="Public repos 26, Stars received 20, Contributions 782, Active days 172"></p>
+<p><img src="assets/numbers.svg" width="100%" alt="Public repos 26, Stars received 20, Contributions 783, Active days 172"></p>
 
 <p><sub>Contribution counts cover the past year. Stars are the total across my public repositories.</sub></p>
 
@@ -148,7 +148,7 @@
 
 <p>For hardware projects I also use <b>Verilog, Cadence Virtuoso, Genus, Innovus and Tempus</b>. GitHub often lists Python first because the training and verification code lives alongside the RTL.</p>
 
-<p><img src="assets/languages.svg" width="100%" alt="Python 10, JavaScript 4, Jupyter Notebook 4, Other 6, Unclassified 2"></p>
+<p><img src="assets/languages.svg" width="100%" alt="Python 11, JavaScript 4, Jupyter Notebook 4, Other 6, Unclassified 1"></p>
 
 <p><img src="assets/activity.svg" width="100%" alt="Weekly contributions, 28 Dec 2025 – 28 Dec 2026. Peak of 52 contributions."></p>
 
