@@ -1,0 +1,38 @@
+name: Refresh profile
+on:
+  schedule:
+    - cron: '13,43 * * * *'
+  workflow_dispatch:
+  watch:
+    types: [started]
+  push:
+    branches: [main]
+
+permissions:
+  contents: write
+
+concurrency:
+  group: refresh-profile
+  cancel-in-progress: false
+
+jobs:
+  refresh:
+    if: github.repository == 'AishikTokdar/AishikTokdar'
+    runs-on: ubuntu-latest
+    timeout-minutes: 5
+    steps:
+      - uses: actions/checkout@v4
+        with:
+          ref: main
+      - name: Read GitHub activity and render charts
+        env:
+          GH_TOKEN: ${{ github.token }}
+        run: python3 scripts/profile.py
+      - name: Publish changed stats
+        run: |
+          git add README.md assets/numbers.svg assets/languages.svg assets/activity.svg
+          if git diff --cached --quiet; then exit 0; fi
+          git config user.name 'github-actions[bot]'
+          git config user.email '41898282+github-actions[bot]@users.noreply.github.com'
+          git commit -m "Refresh public GitHub activity"
+          git push origin HEAD:main
