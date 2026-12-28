@@ -8,7 +8,7 @@
 
 <p align="center"><a href="https://www.linkedin.com/in/aishiktokdar/"><img src="assets/link0.svg" width="143" alt="LinkedIn"></a> &nbsp; <a href="https://orcid.org/0009-0007-8509-5721"><img src="assets/link1.svg" width="143" alt="ORCID"></a> &nbsp; <a href="https://researchpaperrag.pages.dev/"><img src="assets/link3.svg" width="143" alt="Paper search"></a> &nbsp; <a href="https://github.com/AishikTokdar/PulseStream"><img src="assets/link2.svg" width="143" alt="PulseStream"></a></p>
 
-<p><img src="assets/numbers.svg" width="100%" alt="Public repos 26, Stars received 20, Contributions 783, Active days 172"></p>
+<p><img src="assets/numbers.svg" width="100%" alt="Public repos 26, Stars received 20, Contributions 784, Active days 172"></p>
 
 <p><sub>Contribution counts cover the past year. Stars are the total across my public repositories.</sub></p>
 
