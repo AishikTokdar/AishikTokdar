@@ -1,31 +1,46 @@
-name: Refresh profile
+name: Daily GitHub profile
 on:
   schedule:
-    - cron: '13,43 * * * *'
+    # 19:15 India Standard Time
+    - cron: '45 13 * * *'
   workflow_dispatch:
-  watch:
-    types: [started]
-  push:
-    branches: [main]
 
 permissions:
-  contents: write
+  contents: read
 
 concurrency:
   group: refresh-profile
   cancel-in-progress: false
 
 jobs:
-  refresh:
-    if: github.repository == 'AishikTokdar/AishikTokdar'
+  metadata:
+    if: github.repository == 'AishikTokdar/AishikTokdar' && github.ref == 'refs/heads/main'
     runs-on: ubuntu-latest
+    timeout-minutes: 15
+    steps:
+      - uses: actions/checkout@11bd71901bbe5b1630ceea73d27597364c9af683 # v4.2.2
+        with:
+          persist-credentials: false
+      - name: Test repository metadata rules
+        run: python3 -m unittest discover -s scripts -p test_metadata.py
+      - name: Review repository descriptions and topics
+        env:
+          REPO_METADATA_TOKEN: ${{ secrets.REPO_METADATA_TOKEN }}
+        run: python3 scripts/metadata.py --apply
+
+  refresh:
+    needs: metadata
+    if: always() && !cancelled() && github.repository == 'AishikTokdar/AishikTokdar' && github.ref == 'refs/heads/main'
+    runs-on: ubuntu-latest
+    permissions:
+      contents: write
     timeout-minutes: 5
     steps:
-      - uses: actions/checkout@v4
+      - uses: actions/checkout@11bd71901bbe5b1630ceea73d27597364c9af683 # v4.2.2
         with:
           ref: main
       - name: Test project discovery and ordering
-        run: python3 -m unittest discover -s scripts
+        run: python3 -m unittest discover -s scripts -p test_projects.py
       - name: Refresh public project listings and charts
         env:
           GH_TOKEN: ${{ github.token }}
