@@ -8,7 +8,7 @@
 
 <p align="center"><a href="https://www.linkedin.com/in/aishiktokdar/"><img src="assets/link0.svg" width="143" alt="LinkedIn"></a> &nbsp; <a href="https://orcid.org/0009-0007-8509-5721"><img src="assets/link1.svg" width="143" alt="ORCID"></a> &nbsp; <a href="https://researchpaperrag.pages.dev/"><img src="assets/link3.svg" width="143" alt="Paper search"></a> &nbsp; <a href="https://github.com/AishikTokdar/PulseStream"><img src="assets/link2.svg" width="143" alt="PulseStream"></a></p>
 
-<p><img src="assets/numbers.svg" width="100%" alt="Public repos 26, Stars received 20, Contributions 785, Active days 172"></p>
+<p><img src="assets/numbers.svg" width="100%" alt="Public repos 26, Stars received 20, Contributions 788, Active days 173"></p>
 
 <p><sub>Contribution counts cover the past year. Stars are the total across my public repositories.</sub></p>
 
@@ -232,7 +232,7 @@
 
 <p><img src="assets/languages.svg" width="100%" alt="Python 11, JavaScript 4, Jupyter Notebook 4, Other 6, Unclassified 1"></p>
 
-<p><img src="assets/activity.svg" width="100%" alt="Weekly contributions, 28 Dec 2025 – 28 Dec 2026. Peak of 52 contributions."></p>
+<p><img src="assets/activity.svg" width="100%" alt="Weekly contributions, 28 Dec 2025 – 29 Dec 2026. Peak of 52 contributions."></p>
 
 <p><sub>Each bar represents a week. Orange marks the busiest week, and the last bar includes the current week so far.</sub></p>
 
